@@ -1,7 +1,7 @@
 
 # Weik.io Integration Developer (weikio-integration-developer)
 
-The whole Weik.io 2026.2.4 platform in one container, with the Weik.io CLI signed in, for building Camel integrations in your own project
+The Weik.io 2026.2.5 platform in one container, for building Camel integrations in your own project. The Weik.io CLI is signed in.
 
 ## Options
 

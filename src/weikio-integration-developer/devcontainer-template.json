@@ -1,8 +1,8 @@
 {
     "id": "weikio-integration-developer",
-    "version": "2.1.0",
+    "version": "2.2.0",
     "name": "Weik.io Integration Developer",
-    "description": "The whole Weik.io 2026.2.4 platform in one container, with the Weik.io CLI signed in, for building Camel integrations in your own project",
+    "description": "The Weik.io 2026.2.5 platform in one container, for building Camel integrations in your own project. The Weik.io CLI is signed in.",
     "documentationURL": "https://weik.io/docs/start/try-on-your-machine",
     "licenseURL": "https://github.com/weikio/devcontainer-templates/blob/main/LICENSE",
     "options": {},
